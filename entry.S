@@ -18,10 +18,7 @@
 # 	boot
 # }
 
-#include "asm.h"
-#include "memlayout.h"
-#include "mmu.h"
-#include "param.h"
+#include "xv6.inc"
 
 # Multiboot header.  Data to direct multiboot loader.
 .p2align 2
